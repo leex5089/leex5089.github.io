@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="Won Lee, PhD — research scientist and applied economist working on early childhood and K–12 education policy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/wl.css?v=2026-11">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">Won Lee</a>
+      <nav class="nav" aria-label="Main">
+        <a href="/_pages/Research/">Research</a>
+        <a href="/_pages/CV/">CV</a>
+        <a href="/_pages/Data/">Data</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+{{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Won Lee</span>
+      <span class="footer-links">
+        <a href="mailto:wlee@ccfc.ca.gov">Email</a>
+        <a href="https://scholar.google.com/citations?user=6ezo0KkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://github.com/leex5089" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/won-fy-lee-9437963b" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var path = location.pathname.toLowerCase().replace(/index\.html$/, '');
+      document.querySelectorAll('.nav a').forEach(function (a) {
+        var href = a.getAttribute('href').toLowerCase();
+        if (path.indexOf(href) === 0) a.setAttribute('aria-current', 'page');
+      });
+    })();
+  </script>
+</body>
+</html>
